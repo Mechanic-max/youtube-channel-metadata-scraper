@@ -1,0 +1,7 @@
+selenium
+scrapy
+pandas
+openpyxl
+gspread
+google-auth
+python-dotenv

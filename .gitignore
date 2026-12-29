@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Environment & credentials
+.env
+credentials.json
+
+# Scraped outputs & archives
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.rar
+*.zip
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
